@@ -48,7 +48,7 @@ SponsorPath gives general information, not immigration or legal advice. Visa rul
 
 ## Requirements
 
-Claude Code, with web search or browser access for finding jobs and checking employers. No API keys are needed.
+Claude Code with web search. Browser access helps a lot, because some official sponsor lists are too long for the normal page reader. Without it, SponsorPath may ask you to search a list yourself. No API keys are needed.
 
 ## License
 
