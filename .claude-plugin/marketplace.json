@@ -1,0 +1,12 @@
+{
+  "name": "sponsorpath",
+  "description": "SponsorPath: CV and visa-sponsored job help for people moving abroad",
+  "owner": { "name": "SponsorPath" },
+  "plugins": [
+    {
+      "name": "sponsorpath",
+      "source": "./",
+      "description": "Rewrite your CV for a new country, find visa-sponsored jobs, check employers on official lists and prepare honest applications."
+    }
+  ]
+}
