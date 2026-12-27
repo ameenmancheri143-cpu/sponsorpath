@@ -23,7 +23,8 @@ Being on a list means an employer **can** sponsor, or **has** sponsored. It neve
 
 - **List:** [IND public register of recognised sponsors: work](https://ind.nl/en/public-register-recognised-sponsors/public-register-work)
 - **Rules:** [Highly skilled migrant](https://ind.nl/en/residence-permits/work/highly-skilled-migrant)
-- **How to check:** the register shows the organisation name and its Chamber of Commerce (KvK) number, not its town. Large companies can have several entries. Compare the KvK number with the one on the company's own website or in its offer.
+- **Salary minimums:** [Required amounts](https://ind.nl/en/required-amounts-income-requirements). These change every year on 1 January and depend on age, with a lower amount for people under 30.
+- **How to check:** the register shows the organisation name and its Chamber of Commerce (KvK) number, not its town. It uses legal names, so Miro is listed as RealtimeBoard and SIDN as Stichting Internet Domeinregistratie Nederland. Large companies can have several entries. Compare the KvK number with the one on the company's own website or in its offer.
 - **How to read it:** for the highly skilled migrant route the employer must normally be on this register. IND describes an exception for Turkish nationals. Other work routes have their own rules.
 
 ## Germany

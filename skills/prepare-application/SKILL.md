@@ -13,7 +13,7 @@ First read these files and follow them:
 Work on one job at a time.
 
 1. Get the job advert as a link or pasted text, and the user's CV. Prefer the newest `sponsorpath-files/cv-<country>` file. If there isn't one, offer `/sponsorpath:fix-cv` first.
-2. Confirm the job is still open. If the employer hasn't been checked, follow steps 2 to 6 of `${CLAUDE_PLUGIN_ROOT}/skills/check-employer/SKILL.md`. If the result is a strong warning, stop and explain.
+2. Confirm the job is still open. If the employer hasn't been checked, follow steps 2 to 6 of `${CLAUDE_PLUGIN_ROOT}/skills/check-employer/SKILL.md`. If the result is a strong warning, stop and explain. If the employer isn't on the official list, or the pay is below the visa minimum, tell the user before writing anything and let them decide.
 3. List the essential requirements. Next to each, put the user's real evidence or "gap". If they miss a legal requirement, such as a licence, say so before writing anything.
 4. Tailor the CV. Change the order, emphasis and wording, but no facts. Use the advert's terms only where they truly describe the user's experience.
 5. Write a cover letter of up to one page, or whatever the advert asks for:
@@ -24,7 +24,7 @@ Work on one job at a time.
 
    If the advert doesn't mention sponsorship, explain the choice: raising it now can save time, while waiting risks a late rejection. Let the user decide. If the form asks, the answer must be truthful.
 6. Draft answers to any application questions. Leave passport, ID, bank, health and equality questions for the user to fill in themselves.
-7. Save the files in `sponsorpath-files/applications/<employer>-<job>/`. Use only letters, numbers and hyphens in folder names.
+7. Save the CV and letter in `sponsorpath-files/applications/<employer>-<job>/`, as Word files if you can, otherwise as `.html` pages ready to print to PDF. Use only letters, numbers and hyphens in folder names.
 8. Add a row to `sponsorpath-files/applications.csv`, creating it with this header if needed: `date,employer,job,country,link,sponsorship_in_advert,employer_check,status,follow_up`. Put quotes around any value containing a comma or a quote mark, and double any quote marks inside it. If a value starts with `=`, `+`, `-` or `@`, put an apostrophe in front so a spreadsheet can't run it as a formula. Set the status to `ready`, not `sent`.
 9. Show the user the final CV and letter, the gaps, and a checklist: facts correct, contact details correct, right files attached, deadline and link.
 

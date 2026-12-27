@@ -19,7 +19,10 @@ First read `${CLAUDE_PLUGIN_ROOT}/references/safety-rules.md` and follow it thro
    - whether someone with their citizenship is likely to need sponsorship
    - whether their job is regulated there and needs a licence or recognised qualification
    - whether the job is open to overseas applicants
-5. Save `sponsorpath-files/profile.md` with their target country, target role, experience summary, qualifications, languages, citizenship, work permission, start date and open questions. Tell the user what you saved and where. Leave out ID numbers, date of birth and home address.
+   - whether there is a minimum salary, what it is today and when it next changes
+
+   Some rules depend on age, such as a lower salary minimum for people under 30. Only then, ask which age band they are in. Don't ask for a date of birth.
+5. Save `sponsorpath-files/profile.md` with their target country, target role, experience summary, qualifications, languages, citizenship, work permission, age band if you asked for it, start date, the visa rules you checked with links and dates, and open questions. Tell the user what you saved and where. Leave out ID numbers, date of birth and home address.
 6. Finish with a short, honest summary: what's in their favour, what could block them, and the next step. Usually that is `/sponsorpath:fix-cv`.
 
 If something looks like a serious barrier, such as a closed occupation or a missing licence, say so now, with the official link.

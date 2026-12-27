@@ -25,7 +25,7 @@ First read these files and follow them:
    - Use a simple one-column layout with normal headings and no text inside images, so application software can read it. For Germany, the table-style layout is fine.
    - Use the country's spelling, date format and paper size.
 6. Compare the new CV with your fact list line by line. Remove or question anything that isn't supported.
-7. Save it as `sponsorpath-files/cv-<country>.docx` if you can make Word files, otherwise as `.md`. Write the country with letters and hyphens only, such as `cv-new-zealand.docx`. If that file already exists, add a number instead of replacing it.
+7. Save it as `sponsorpath-files/cv-<country>.docx` if you can make Word files. Otherwise save it as a clean `.html` page set up for the right paper size, and tell the user to open it in a browser and choose Print, then Save as PDF. Never leave them with only a Markdown file, because employers can't use it. Write the country with letters and hyphens only, such as `cv-new-zealand.docx`. If that file already exists, add a number instead of replacing it.
 8. Show the user what changed in a short table with three columns: before, after and why. Then list what you removed and anything they still need to confirm.
 
 If the new CV is in a language the user doesn't speak well, tell them to have a fluent speaker check it, and that they may be interviewed in that language.

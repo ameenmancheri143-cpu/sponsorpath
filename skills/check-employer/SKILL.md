@@ -13,7 +13,7 @@ First read these files and follow them:
 If the user says they are about to pay or send documents, tell them to wait until the check is done. Say this first.
 
 1. Ask for what's missing: the employer's exact name, country and town, the advert or message, and how contact started. Tell them to cover passport and bank numbers before sharing anything.
-2. Check the official list for that country. Try the legal name and the trading name. Similar names are common, so also match the town or company number, whichever the list shows. If two companies could match, say so.
+2. Check the official list for that country. Try the trading name and the legal name, which can be completely different. The legal name and company number are often on the company's contact, terms or privacy page. If the list shows company numbers, search by number before you say "not found". Similar names are common, so also match the town or company number, whichever the list shows. If two companies could match, say so.
 3. Check that the company itself is real, using the country's official company register where there is one.
 4. Check that this job is real. Scammers often use the names of real, licensed companies. Find the company's website through your own search, not through a link in the message. Look for the vacancy there, and compare the email domain and phone number.
 5. Look for warning signs:
